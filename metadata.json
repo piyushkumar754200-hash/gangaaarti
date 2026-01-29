@@ -1,0 +1,7 @@
+{
+  "name": "Ganga Aarti Heritage - Spiritual Booking Portal",
+  "description": "A premium, spiritual, and user-friendly platform for booking Ganga Aarti experiences across Haridwar, Varanasi, and Rishikesh. Features real-time spiritual guidance and seamless booking flows.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
